@@ -1,7 +1,7 @@
 {
     "server": {
-        "host": "localhost",
+        "host": "0.0.0.0",
         "port": "8000"
-    }
-
+    },
+    "publicUrl": "https://rides-ratings-distinct-rob.trycloudflare.com"
 }
